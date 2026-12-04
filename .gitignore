@@ -3,3 +3,6 @@ DAZStudio4 Temp
 Content Database
 
 /Bozze/
+
+# Local DAZ MCP analysis data and experimental scenes
+/.daz-mcp-cache/
