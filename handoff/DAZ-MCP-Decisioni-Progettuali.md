@@ -458,6 +458,9 @@ Realizzare in `daz-mcp` un modulo di analisi geometrica della scena che **integr
 - Cache locale riutilizzabile `/.daz-mcp-cache/`, `.gitignore` aggiornato; modelli/pesi e file sperimentali fuori Git; valutare riuso di `validate_genesis9_rig.py` con test di parità prima di eventuali rimozioni.
 
 ### Qualità e consegna
+- **Lavoro autonomo continuativo:** procedere con implementazione, correzioni, collaudi e documentazione fino al completamento del mandato. Il completamento di una singola funzione o di un test intermedio non è motivo per terminare il lavoro, consegnare un riepilogo parziale o aspettare un nuovo «procedi» dell'utente.
+- **Comunicazione essenziale:** non inviare un resoconto per ogni implementazione o test. Durante il lavoro fornire soltanto brevi aggiornamenti utili su avanzamento complessivo, cambiamenti significativi e ostacoli; mantenere i dettagli tecnici e gli esiti dei collaudi nella documentazione di sviluppo. Presentare il riepilogo completo alla conclusione del mandato.
+- Coinvolgere l'utente quando serve una decisione a lui riservata, per informazioni sui README dei submoduli asset e sulle associazioni della sidebar, oppure per un ostacolo non risolvibile autonomamente. Continuare nel frattempo tutte le attività indipendenti dalla risposta. Non richiedere conferme per scelte tecniche già delegate o interventi già autorizzati.
 - Preferire API affidabili, strumenti ad alto livello, operazioni batch, output compatti e minori round-trip per risparmiare token senza perdere dati necessari alla verifica.
 - La scelta di stack, librerie, modelli, architettura browser/desktop e ordine tecnico è delegata a Codex; non chiedere conferma su dettagli risolvibili con prove. Le decisioni già approvate nel presente file restano vincolanti.
 - **Non dichiarare completate funzionalità non testate**. Se una funzione non è supportata da DAZ Studio o dal client, documentare il limite e implementare il miglior fallback possibile.

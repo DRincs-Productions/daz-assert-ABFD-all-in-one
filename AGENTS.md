@@ -8,6 +8,10 @@ Before starting, connecting to, or calling any MCP server for this project, firs
 
 This repository is the central workspace for DAZ Studio projects and asset production. `Scene ABFD/` contains the DAZ scenes. `Assert ABFD/` is the library of assets we create, such as characters and locations. The other top-level DAZ content folders are working/source libraries used to build our assets, which are then used in scenes; do not confuse these source folders with the scenes themselves. Many top-level folders are Git submodules. `docs/` contains the Markdown documentation for the project assets across the libraries; use `docs/_Sidebar.md` as its index and consult the relevant asset page when working with an asset. `mcp-server/` contains the DAZ MCP server and its supporting files. `Bozze/` is the local holding area for assets still in draft. Its contents are intentionally excluded from Git and should not be committed.
 
+## MCP server modification boundary
+
+Do not modify, patch, or commit changes to the upstream DAZ MCP server in `mcp-server/`, including when working in the main project repository. Treat that submodule as read-only. If a needed capability is missing, document the gap and propose work in a separate project-owned extension or tool; do not implement it inside the upstream server.
+
 ## Use DAZ Studio Formats for DAZ assets
 
 For DAZ asset discovery, browsing, loading, saving, and path resolution, always use the directories registered under **DAZ Studio Formats** in DAZ Studio. Do not assume every project folder is a content library or substitute Poser Formats. Treat DAZ Studio's live content manager list as the authoritative source; the local `ContentDirectoryManager.dsx` was found empty while DAZ Studio had active directories configured, so do not rely on that file alone.
@@ -71,6 +75,8 @@ Follow the relevant step-by-step workflow in `docs/`:
 - [Add an asset to our asset library](docs/Procedure-Add-Asset.md)
 
 ## Maintain project procedures and instructions
+
+For an authorized implementation mandate, continue autonomously through implementation, debugging, testing and documentation until the mandate is complete. Do not end work or wait for another user prompt after each feature or intermediate test. Keep progress updates brief and focused on overall progress, significant changes or obstacles; record per-feature implementation and test details in development documentation and deliver the full report at completion. Ask the user only for reserved decisions, asset-submodule descriptions, sidebar mappings or obstacles that cannot be resolved autonomously, while continuing independent work.
 
 During project work, update the relevant Markdown procedure and `AGENTS.md` when the user clarifies a convention or when a workflow sequence has been verified. Keep project-wide rules and conventions in `AGENTS.md`; keep task-specific steps in the relevant procedure file. This maintenance rule applies across all project workflows, not only DAZ scene creation.
 
