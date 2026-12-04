@@ -120,3 +120,6 @@
 [submodule "Scene ABFD"]
 	path = Scene ABFD
 	url = https://github.com/DRincs-Productions/daz-assert-ABFD-scene
+[submodule "daz-mcp"]
+	path = daz-mcp
+	url = https://github.com/DRincs-Productions/daz-mcp.git
